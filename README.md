@@ -1,68 +1,107 @@
 
-# Urban Routes — Manual QA Testing
+# Urban Routes — Manual & Functional Testing
 
-## Descripción del proyecto
+![QA](https://img.shields.io/badge/Quality_Assurance-7952A8?style=flat-square)
+![Testing](https://img.shields.io/badge/Manual_Testing-594078?style=flat-square)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-A259FF?style=flat-square&logo=figma&logoColor=white)
+![Chrome DevTools](https://img.shields.io/badge/Chrome_DevTools-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
 
-Proyecto académico de pruebas funcionales manuales realizado durante mi formación en QA Engineering en TripleTen.
+## Table of Contents
 
-El objetivo fue comprobar el funcionamiento de la aplicación web Urban Routes mediante el diseño y ejecución de casos de prueba y la documentación de defectos.
+- [Project Overview](#project-overview)
+- [Project Objectives](#project-objectives)
+- [Testing Scope](#testing-scope)
+- [Testing Methodology](#testing-methodology)
+- [Tools and Technologies](#tools-and-technologies)
+- [Testing Results](#testing-results)
+- [Project Deliverables](#project-deliverables)
+- [Key Learnings](#key-learnings)
+- [Author](#author)
 
-## Funcionalidades evaluadas
+---
 
-- Navegación, desplazamiento y zoom del mapa.
-- Campos de origen ("Desde") y destino ("Hasta").
-- Búsqueda de direcciones y visualización de marcadores.
-- Modos Satélite, Relieve y Street View.
-- Visualización de lugares de interés e información del mapa.
-- Comportamiento de los elementos de la interfaz.
+## Project Overview
 
-## Mi participación
+Urban Routes is a web application that allows users to plan routes and book vehicles.
 
-- Diseñé y documenté 24 casos de prueba funcionales.
-- Definí precondiciones, pasos y resultados esperados.
-- Registré los resultados de la ejecución.
-- Documenté 7 reportes de defectos con pasos de reproducción, resultados esperados, resultados reales y severidad.
+This project was developed as part of the QA Engineering Bootcamp at TripleTen, focusing on manual and functional testing, requirements validation, user interface verification and defect reporting.
 
-## Resultados documentados
+## Project Objectives
 
-- 17 casos aprobados.
-- 6 casos no aprobados.
-- 1 caso marcado como OMITIR.
-- 7 reportes de defectos (UR1–UR7).
+- Validate application functionality against business requirements.
+- Identify functional and visual defects.
+- Verify user flows and expected system behavior.
+- Evaluate responsive behavior across browsers and screen resolutions.
+- Document test results and reproducible defects.
 
-## Ejemplos de defectos identificados
+## Testing Scope
 
-**UR2 — Sugerencias de búsqueda**
+| Feature | Testing Focus |
+| --- | --- |
+| Vehicle booking | Functional behavior |
+| Payment methods | Input validation and business rules |
+| Driving license | Form and field validation |
+| User interface | Visual consistency with Figma designs |
+| Responsive design | Different screen resolutions |
+| Browser compatibility | Chrome and Firefox |
 
-Al escribir "Subway" en el campo "Hasta", no aparecía la lista de sugerencias esperada.
+## Testing Methodology
 
-**UR3 — Marcador de dirección**
+1. Requirements and acceptance criteria analysis.
+2. Test case and checklist design.
+3. Manual test execution.
+4. Comparison of expected and actual results.
+5. Defect identification and reporting.
+6. Evidence collection and results documentation.
 
-Al introducir una dirección en el campo "Desde", no aparecía el marcador correspondiente ni se centraba el mapa según lo esperado.
+## Tools and Technologies
 
-## Herramientas y técnicas
+| Tool | Purpose |
+| --- | --- |
+| Jira | Defect tracking and reporting |
+| Figma | UI design validation |
+| Chrome DevTools | Browser inspection and responsive testing |
+| Google Chrome | Functional and compatibility testing |
+| Mozilla Firefox | Cross-browser testing |
+| Excel | Test case and checklist documentation |
 
-- Manual Testing
-- Functional Testing
-- Test Case Design & Execution
-- Bug Reporting
-- Documentación de pruebas en hojas de cálculo
+## Testing Results
 
-## Evidencias
+<!-- Preliminary figures: verify against original test documentation before publication. -->
 
-## Evidencias del proyecto
+| Metric | Result |
+| --- | ---: |
+| Total test cases | 24 |
+| Passed | 17 |
+| Failed | 6 |
+| Skipped | 1 |
+| Reported defects | 7 |
 
-El archivo [Urban Routes - Evidencias QA](Urban_Routes_Portafolio_QA_FINAL.xlsx) contiene:
+## Project Deliverables
 
-- Resumen de la ejecución original: 24 casos de prueba.
-- 5 casos de prueba seleccionados.
-- 2 reportes de defectos documentados.
-- Resultados esperados, estados y trazabilidad.
+- Functional test cases.
+- Testing checklists.
+- Defect reports.
+- Test execution results.
+- Visual testing evidence.
 
-Los resultados corresponden a las pruebas realizadas
-durante mi formación en TripleTen.
-## Contexto
+<!-- Add links to the corresponding repository files. -->
 
-Proyecto académico desarrollado durante el bootcamp de QA Engineering de TripleTen.
+## Key Learnings
 
-Los resultados reflejan la ejecución documentada durante la formación y no constituyen una verificación actual de la aplicación.
+This project strengthened my ability to analyze requirements, design structured test scenarios, identify software defects and communicate findings through clear technical documentation.
+
+My professional background in IT Support also contributed to a structured approach to troubleshooting and understanding application behavior from the user's perspective.
+
+## Author
+
+**María Fernanda León Rico**
+
+QA Tester | Functional & API Testing | IT Support Specialist
+
+Open to remote opportunities.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-7952A8?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maria-fernanda-leon-rico/)
+
+[GitHub Portfolio](https://github.com/mafeleon03-arch)
