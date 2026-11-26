@@ -105,3 +105,9 @@ Open to remote opportunities.
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-7952A8?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maria-fernanda-leon-rico/)
 
 [GitHub Portfolio](https://github.com/mafeleon03-arch)
+
+## Project Documentation
+
+The complete QA documentation is available in the following Excel workbook.
+
+[![Download QA Documentation](https://img.shields.io/badge/Download-QA_Documentation-7952A8?style=for-the-badge&logo=googlesheets&logoColor=white)](./Urban_Routes_Portafolio_QA_FINAL.xlsx)
